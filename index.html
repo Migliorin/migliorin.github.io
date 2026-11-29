@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lucas Migliorin — Engenheiro de Machine Learning</title>
+  <meta name="description" content="Engenheiro de Machine Learning em Manaus, AM. Modelos de previsão, assistentes com LLMs locais e visão computacional, do tratamento dos dados ao deploy.">
+  <meta name="theme-color" content="#0F0D1F">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <!-- Lucide icons (ISC) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  </svg>
+
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="#topo">lucas.migliorin</a>
+      <nav class="nav__right" aria-label="Principal">
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#publicacoes">Publicações</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="assets/cv-lucas-migliorin.pdf" download>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span class="cv-label">Baixar CV</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="topo">
+      <div class="container hero__inner">
+        <p class="hero__name">Lucas Migliorin</p>
+        <h1 class="hero__title">Engenheiro de Machine Learning</h1>
+        <p class="hero__lead">Construo modelos de previsão, assistentes com LLMs locais e visão computacional — do tratamento dos dados ao deploy. 3+ anos aplicando IA à indústria em Manaus, AM.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#projetos">Ver projetos</a>
+          <a class="btn btn--outline" href="#contato">Entrar em contato</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="areas" id="sobre" aria-label="Áreas de atuação">
+      <ul class="container areas__grid">
+        <li class="area">
+          <h2 class="area__title">Séries temporais</h2>
+          <p>Previsão industrial e de energia com LSTM e Transformers.</p>
+        </li>
+        <li class="area">
+          <h2 class="area__title">LLMs locais</h2>
+          <p>Assistentes com llama.cpp rodando no servidor do cliente.</p>
+        </li>
+        <li class="area">
+          <h2 class="area__title">Visão computacional</h2>
+          <p>Detecção, CLIP e YOLO, do treino ao dispositivo.</p>
+        </li>
+        <li class="area">
+          <h2 class="area__title">Deploy otimizado</h2>
+          <p>APIs com FastAPI e modelos acelerados com ONNX e TensorRT.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section section--surface" id="experiencia" aria-labelledby="exp-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">// experiência</p>
+          <h2 class="section-title" id="exp-title">Onde apliquei IA</h2>
+        </header>
+
+        <article class="job">
+          <div class="job__meta">
+            <p class="mono-date">Jun 2025 — Presente</p>
+            <p class="job__company">Instituto Conecthus</p>
+          </div>
+          <div class="job__body">
+            <h3 class="job__role">Desenvolvedor de IA (Full Stack Jr.)</h3>
+            <ul class="bullets">
+              <li>Pipeline que coleta e organiza dados de 4 linhas de produção (12 máquinas), reduzindo 3 GB para ~5 MB.</li>
+              <li>Assistente virtual com LLM local (llama.cpp) sobre o sistema de gestão de ativos, rodando no servidor do cliente.</li>
+              <li>Previsão de temperatura de forno industrial 1 h à frente (LSTM, erro médio ~15 °C) e de geração solar 3 h à frente (R² 0,98).</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologias">
+              <li>LSTM</li><li>Transformer</li><li>llama.cpp</li><li>FastAPI</li><li>MLflow</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <div class="job__meta">
+            <p class="mono-date">Nov 2024 — Jul 2025</p>
+            <p class="job__company">Sidia Instituto de Ciência e Tecnologia</p>
+          </div>
+          <div class="job__body">
+            <h3 class="job__role">Estagiário em Machine Learning</h3>
+            <ul class="bullets">
+              <li>Avaliação automática de fidelidade de avatares gerados por IA, nota de 0 a 1 (CLIP).</li>
+              <li>Inferência 2,4× mais rápida (6 s → 2,5 s) com conversão para ONNX; comparação FLUX × Stable Diffusion.</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologias">
+              <li>CLIP</li><li>ONNX</li><li>FLUX</li><li>Stable Diffusion</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <div class="job__meta">
+            <p class="mono-date">Mar 2023 — Abr 2024</p>
+            <p class="job__company">Instituto Itriad</p>
+          </div>
+          <div class="job__body">
+            <h3 class="job__role">Desenvolvedor de IA (Full Stack Jr.)</h3>
+            <ul class="bullets">
+              <li>Estimativa de direção da cabeça para detectar pessoas se olhando em babá eletrônica (cliente de Taiwan).</li>
+              <li>Detector de sorriso de bebê embarcado no dispositivo (YOLOv5 + ONNX + TensorRT).</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologias">
+              <li>YOLOv5</li><li>TensorRT</li><li>Edge AI</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--projects" id="projetos" aria-labelledby="proj-title">
+      <div class="container">
+        <div class="projects-head">
+          <header class="section-head">
+            <p class="kicker">// projetos</p>
+            <h2 class="section-title" id="proj-title">Projetos em destaque</h2>
+          </header>
+          <a class="btn btn--outline" href="https://github.com/Migliorin?tab=repositories" target="_blank" rel="noopener">
+            Ver todos no GitHub<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+          </a>
+        </div>
+
+        <ul class="projects">
+          <li class="project">
+            <div class="project__top">
+              <span class="lang">Python</span>
+              <span class="project__link">github<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <h3 class="project__title"><a href="https://github.com/Migliorin/Effective-RAG" target="_blank" rel="noopener">Effective RAG</a></h3>
+            <p>Sistema RAG experimental focado em busca semântica, com backend e chatbot no NextLevel-Knowledge.</p>
+            <ul class="chips" aria-label="Tópicos"><li>RAG</li><li>Embeddings</li><li>LLM</li></ul>
+          </li>
+          <li class="project">
+            <div class="project__top">
+              <span class="lang">Python</span>
+              <span class="project__link">github<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <h3 class="project__title"><a href="https://github.com/Migliorin/Agent-Local" target="_blank" rel="noopener">Agent Local</a></h3>
+            <p>Agente de IA executado localmente, sem depender de APIs externas.</p>
+            <ul class="chips" aria-label="Tópicos"><li>Agents</li><li>LLM local</li></ul>
+          </li>
+          <li class="project">
+            <div class="project__top">
+              <span class="lang">Jupyter</span>
+              <span class="project__link">github<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <h3 class="project__title"><a href="https://github.com/Migliorin/Workshop-ML-LLM" target="_blank" rel="noopener">Workshop ML &amp; LLM</a></h3>
+            <p>Notebooks, slides e um servidor MCP com banco de dados usados em workshop de dados e ML.</p>
+            <ul class="chips" aria-label="Tópicos"><li>MCP</li><li>Workshop</li><li>Ensino</li></ul>
+          </li>
+          <li class="project">
+            <div class="project__top">
+              <span class="lang">Jupyter</span>
+              <span class="project__link">github<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <h3 class="project__title"><a href="https://github.com/Migliorin/Attention-Is-All-You-Need-From-Scratch" target="_blank" rel="noopener">Transformer do zero</a></h3>
+            <p>Implementação do paper "Attention Is All You Need" do zero, peça por peça.</p>
+            <ul class="chips" aria-label="Tópicos"><li>Transformers</li><li>PyTorch</li></ul>
+          </li>
+          <li class="project">
+            <div class="project__top">
+              <span class="lang">C</span>
+              <span class="project__link">github<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <h3 class="project__title"><a href="https://github.com/Migliorin/Neural-Network-Scratch" target="_blank" rel="noopener">Rede neural em C</a></h3>
+            <p>MLP em C puro treinado com backpropagation baseado em diferenciação automática.</p>
+            <ul class="chips" aria-label="Tópicos"><li>C</li><li>Autodiff</li></ul>
+          </li>
+          <li class="project">
+            <div class="project__top">
+              <span class="lang">Python</span>
+              <span class="project__link">github<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span>
+            </div>
+            <h3 class="project__title"><a href="https://github.com/Migliorin/deepfake-detection" target="_blank" rel="noopener">Detecção de Deepfake</a></h3>
+            <p>Código do artigo publicado no ENIAC/BRACIS 2023: processamento de imagens aplicado a uma rede de detecção.</p>
+            <ul class="chips" aria-label="Tópicos"><li>Visão</li><li>Pesquisa</li></ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--surface section--pubs" id="publicacoes" aria-labelledby="pub-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">// pesquisa</p>
+          <h2 class="section-title" id="pub-title">Publicações</h2>
+        </header>
+        <ul class="pubs">
+          <li class="pub">
+            <div>
+              <h3 class="pub__title"><a href="https://doi.org/10.5753/eniac.2023.234266" target="_blank" rel="noopener">Aplicação de Processamento Digital de Imagens em uma rede de detecção de Deepfake</a></h3>
+              <p class="pub__venue">ENIAC/BRACIS 2023 (SBC) · DOI 10.5753/eniac.2023.234266</p>
+            </div>
+            <p class="mono-date">2023</p>
+          </li>
+          <li class="pub">
+            <div>
+              <h3 class="pub__title">Modelo para Análise Automática de Perguntas e Respostas sobre a COVID-19</h3>
+              <p class="pub__venue">Projeto de pesquisa FAPEAM · graduação</p>
+            </div>
+            <p class="mono-date">2020–21</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--surface section--skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">// stack</p>
+          <h2 class="section-title" id="skills-title">Habilidades</h2>
+        </header>
+        <dl class="skills">
+          <div class="skill"><dt>Linguagens</dt><dd>Python, C++, SQL</dd></div>
+          <div class="skill"><dt>Modelagem</dt><dd>Deep Learning (CNNs, LSTMs, Transformers), LLMs, VLMs, CLIP, YOLO, difusão (FLUX / Stable Diffusion), tool calling</dd></div>
+          <div class="skill"><dt>Frameworks</dt><dd>PyTorch, PyTorch Lightning, TensorFlow, Keras, Scikit-learn, Hugging Face (Transformers, Datasets, PEFT/LoRA)</dd></div>
+          <div class="skill"><dt>MLOps &amp; Deploy</dt><dd>FastAPI, Docker, ONNX, TensorRT, llama.cpp, MLflow, TensorBoard, servidores com GPU, Git, Linux</dd></div>
+          <div class="skill"><dt>Formação</dt><dd>Bacharelado em Engenharia de Computação — Universidade do Estado do Amazonas (2019–2026)</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contato" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="panel">
+          <p class="kicker">// contato</p>
+          <h2 class="panel__title" id="contact-title">Quer conversar sobre ML, LLMs ou visão computacional? Me encontre por aqui.</h2>
+          <div class="actions actions--contact">
+            <a class="btn btn--primary" href="mailto:lucasmigliorin@hotmail.com">lucasmigliorin@hotmail.com</a>
+            <a class="btn btn--outline" href="https://www.linkedin.com/in/lucas-migliorin" target="_blank" rel="noopener">LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            <a class="btn btn--outline" href="https://github.com/migliorin" target="_blank" rel="noopener">GitHub<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Lucas Migliorin da Rosa</p>
+      <p class="footer__place">Manaus, AM · Brasil</p>
+    </div>
+  </footer>
+</body>
+</html>
