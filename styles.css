@@ -208,10 +208,15 @@ a { color: inherit; text-decoration: none; }
 }
 .project:hover, .project:focus-within { border-color: var(--primary); }
 .project__top { display: flex; justify-content: space-between; align-items: center; font: 400 13px/1.5 var(--mono); }
-.lang { display: inline-flex; align-items: center; gap: 8px; color: var(--accent); }
-.lang::before { content: ""; width: 8px; height: 8px; background: currentColor; transform: rotate(45deg); }
-.project__link { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); }
-.project__link .icon { width: 14px; height: 14px; }
+.lang { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); }
+.lang::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--lang-color, var(--accent)); }
+/* GitHub language colours; C lightened so the dot shows on the dark card */
+.lang--python { --lang-color: #3572A5; }
+.lang--jupyter { --lang-color: #DA5B0B; }
+.lang--c { --lang-color: #A8B9CC; }
+.project__link { width: 18px; height: 18px; color: var(--muted); transition: color .2s ease; }
+.project:hover .project__link, .project:focus-within .project__link { color: var(--primary); }
+.project .chips { margin-top: auto; }
 .project__title { font: 600 18px/1.3 var(--sans); }
 /* whole card is the tap target */
 .project__title a::after { content: ""; position: absolute; inset: 0; border-radius: 16px; }
