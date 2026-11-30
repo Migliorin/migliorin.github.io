@@ -20,6 +20,12 @@
     <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></symbol>
     <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-trending-up" viewBox="0 0 24 24"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 6h.01"/><path d="M6 18h.01"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
   </svg>
 
@@ -49,12 +55,28 @@
   <main id="conteudo">
     <section class="hero" id="topo">
       <div class="container hero__inner">
-        <p class="hero__name">Lucas Migliorin</p>
-        <h1 class="hero__title">Engenheiro de Machine Learning</h1>
-        <p class="hero__lead">Construo modelos de previsão, assistentes com LLMs locais e visão computacional — do tratamento dos dados ao deploy. 3+ anos aplicando IA à indústria em Manaus, AM.</p>
-        <div class="actions">
-          <a class="btn btn--primary" href="#projetos">Ver projetos</a>
-          <a class="btn btn--outline" href="#contato">Entrar em contato</a>
+        <div class="hero__text">
+          <p class="kicker">// engenheiro de machine learning · manaus, am</p>
+          <h1 class="hero__title">Lucas Migliorin</h1>
+          <p class="hero__role">Engenheiro de Machine Learning</p>
+          <p class="hero__lead">Construo modelos de previsão, assistentes com LLMs locais e visão computacional — do tratamento dos dados ao deploy. 3+ anos aplicando IA à indústria em Manaus, AM.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#projetos">Ver projetos<svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+            <a class="btn btn--outline" href="#contato"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Entrar em contato</a>
+          </div>
+        </div>
+        <!-- decorative: same numbers appear in Experiência -->
+        <div class="terminal" aria-hidden="true">
+          <div class="terminal__dots"><span></span><span></span><span></span></div>
+<pre>$ python forecast.py --horizon 1h
+&gt; modelo: LSTM · forno industrial
+&gt; erro médio: ~15 °C
+
+$ python solar.py --horizon 3h
+&gt; R² = 0,98
+
+$ onnx convert avatar_eval
+&gt; 6 s → 2,5 s  (2,4× mais rápido)</pre>
         </div>
       </div>
     </section>
@@ -62,18 +84,22 @@
     <section class="areas" id="sobre" aria-label="Áreas de atuação">
       <ul class="container areas__grid">
         <li class="area">
+          <span class="area__icon"><svg class="icon" aria-hidden="true"><use href="#i-trending-up"/></svg></span>
           <h2 class="area__title">Séries temporais</h2>
           <p>Previsão industrial e de energia com LSTM e Transformers.</p>
         </li>
         <li class="area">
+          <span class="area__icon"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg></span>
           <h2 class="area__title">LLMs locais</h2>
           <p>Assistentes com llama.cpp rodando no servidor do cliente.</p>
         </li>
         <li class="area">
+          <span class="area__icon"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></span>
           <h2 class="area__title">Visão computacional</h2>
           <p>Detecção, CLIP e YOLO, do treino ao dispositivo.</p>
         </li>
         <li class="area">
+          <span class="area__icon"><svg class="icon" aria-hidden="true"><use href="#i-server"/></svg></span>
           <h2 class="area__title">Deploy otimizado</h2>
           <p>APIs com FastAPI e modelos acelerados com ONNX e TensorRT.</p>
         </li>
@@ -88,12 +114,10 @@
         </header>
 
         <article class="job">
-          <div class="job__meta">
-            <p class="mono-date">Jun 2025 — Presente</p>
-            <p class="job__company">Instituto Conecthus</p>
-          </div>
+          <p class="mono-date job__date">Jun 2025 — Presente</p>
           <div class="job__body">
             <h3 class="job__role">Desenvolvedor de IA (Full Stack Jr.)</h3>
+            <p class="job__company">Instituto Conecthus</p>
             <ul class="bullets">
               <li>Pipeline que coleta e organiza dados de 4 linhas de produção (12 máquinas), reduzindo 3 GB para ~5 MB.</li>
               <li>Assistente virtual com LLM local (llama.cpp) sobre o sistema de gestão de ativos, rodando no servidor do cliente.</li>
@@ -106,12 +130,10 @@
         </article>
 
         <article class="job">
-          <div class="job__meta">
-            <p class="mono-date">Nov 2024 — Jul 2025</p>
-            <p class="job__company">Sidia Instituto de Ciência e Tecnologia</p>
-          </div>
+          <p class="mono-date job__date">Nov 2024 — Jul 2025</p>
           <div class="job__body">
             <h3 class="job__role">Estagiário em Machine Learning</h3>
+            <p class="job__company">Sidia Instituto de Ciência e Tecnologia</p>
             <ul class="bullets">
               <li>Avaliação automática de fidelidade de avatares gerados por IA, nota de 0 a 1 (CLIP).</li>
               <li>Inferência 2,4× mais rápida (6 s → 2,5 s) com conversão para ONNX; comparação FLUX × Stable Diffusion.</li>
@@ -123,12 +145,10 @@
         </article>
 
         <article class="job">
-          <div class="job__meta">
-            <p class="mono-date">Mar 2023 — Abr 2024</p>
-            <p class="job__company">Instituto Itriad</p>
-          </div>
+          <p class="mono-date job__date">Mar 2023 — Abr 2024</p>
           <div class="job__body">
             <h3 class="job__role">Desenvolvedor de IA (Full Stack Jr.)</h3>
+            <p class="job__company">Instituto Itriad</p>
             <ul class="bullets">
               <li>Estimativa de direção da cabeça para detectar pessoas se olhando em babá eletrônica (cliente de Taiwan).</li>
               <li>Detector de sorriso de bebê embarcado no dispositivo (YOLOv5 + ONNX + TensorRT).</li>
@@ -148,7 +168,7 @@
             <p class="kicker">// projetos</p>
             <h2 class="section-title" id="proj-title">Projetos em destaque</h2>
           </header>
-          <a class="btn btn--outline" href="https://github.com/Migliorin?tab=repositories" target="_blank" rel="noopener">
+          <a class="link-more" href="https://github.com/Migliorin?tab=repositories" target="_blank" rel="noopener">
             Ver todos no GitHub<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
           </a>
         </div>
@@ -237,7 +257,7 @@
       </div>
     </section>
 
-    <section class="section section--surface section--skills" aria-labelledby="skills-title">
+    <section class="section section--skills" aria-labelledby="skills-title">
       <div class="container">
         <header class="section-head">
           <p class="kicker">// stack</p>
@@ -253,15 +273,16 @@
       </div>
     </section>
 
-    <section class="section section--contact" id="contato" aria-labelledby="contact-title">
+    <section class="section section--surface section--contact" id="contato" aria-labelledby="contact-title">
       <div class="container">
-        <div class="panel">
+        <div class="contact">
           <p class="kicker">// contato</p>
-          <h2 class="panel__title" id="contact-title">Quer conversar sobre ML, LLMs ou visão computacional? Me encontre por aqui.</h2>
+          <h2 class="contact__title" id="contact-title">Quer conversar sobre ML, LLMs ou visão computacional?</h2>
+          <p class="contact__lead">Me encontre por aqui.</p>
           <div class="actions actions--contact">
-            <a class="btn btn--primary" href="mailto:lucasmigliorin@hotmail.com">lucasmigliorin@hotmail.com</a>
-            <a class="btn btn--outline" href="https://www.linkedin.com/in/lucas-migliorin" target="_blank" rel="noopener">LinkedIn<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
-            <a class="btn btn--outline" href="https://github.com/migliorin" target="_blank" rel="noopener">GitHub<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+            <a class="btn btn--primary" href="mailto:lucasmigliorin@hotmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>lucasmigliorin@hotmail.com</a>
+            <a class="btn btn--outline" href="https://www.linkedin.com/in/lucas-migliorin" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+            <a class="btn btn--outline" href="https://github.com/migliorin" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
           </div>
         </div>
       </div>
