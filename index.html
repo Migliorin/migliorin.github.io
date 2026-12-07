@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lucas Migliorin — Engenheiro de Machine Learning</title>
-  <meta name="description" content="Engenheiro de Machine Learning em Manaus, AM. Modelos de previsão, assistentes com LLMs locais e visão computacional, do tratamento dos dados ao deploy.">
+  <title data-en="Lucas Migliorin — Machine Learning Engineer">Lucas Migliorin — Engenheiro de Machine Learning</title>
+  <meta name="description" content="Engenheiro de Machine Learning em Manaus, AM. Modelos de previsão, assistentes com LLMs locais e visão computacional, do tratamento dos dados ao deploy." data-en-content="Machine Learning Engineer in Manaus, Brazil. Forecasting models, local LLM assistants and computer vision, from data preparation to deployment.">
   <meta name="theme-color" content="#0F0D1F">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,21 +29,27 @@
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
   </svg>
 
-  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <a class="skip" href="#conteudo" data-en="Skip to content">Pular para o conteúdo</a>
 
   <header class="nav">
     <div class="container nav__inner">
       <a class="logo" href="#topo">lucas.migliorin</a>
-      <nav class="nav__right" aria-label="Principal">
+      <nav class="nav__right" aria-label="Principal" data-en-aria-label="Main">
         <ul class="nav__links" id="nav-links">
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#experiencia">Experiência</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#publicacoes">Publicações</a></li>
-          <li><a href="#contato">Contato</a></li>
+          <li><a href="#experiencia" data-en="Experience">Experiência</a></li>
+          <li><a href="#estudos" data-en="Case studies">Estudos de caso</a></li>
+          <li><a href="#projetos" data-en="Projects">Projetos</a></li>
+          <li><a href="#publicacoes" data-en="Publications">Publicações</a></li>
+          <li><a href="#contato" data-en="Contact">Contato</a></li>
+          <li class="nav__lang">
+            <div class="lang-switch" role="group" aria-label="Idioma" data-en-aria-label="Language">
+              <button type="button" data-lang="pt" aria-pressed="true" lang="pt-BR" title="Português">PT</button>
+              <button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
+            </div>
+          </li>
         </ul>
-        <a class="btn btn--primary btn--sm" href="assets/cv-lucas-migliorin.pdf" download>
-          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span class="cv-label">Baixar CV</span>
+        <a class="btn btn--primary btn--sm" href="assets/cv-lucas-migliorin.pdf" data-en-href="assets/cv-lucas-migliorin-en.pdf" download>
+          <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span class="cv-label" data-en="Download CV">Baixar CV</span>
         </a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
           <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
@@ -56,19 +62,27 @@
     <section class="hero" id="topo">
       <div class="container hero__inner">
         <div class="hero__text">
-          <p class="kicker">// engenheiro de machine learning · manaus, am</p>
+          <p class="kicker" data-en="// machine learning engineer · manaus, brazil">// engenheiro de machine learning · manaus, am</p>
           <h1 class="hero__title">Lucas Migliorin</h1>
-          <p class="hero__role">Engenheiro de Machine Learning</p>
-          <p class="hero__lead">Construo modelos de previsão, assistentes com LLMs locais e visão computacional — do tratamento dos dados ao deploy. 3+ anos aplicando IA à indústria em Manaus, AM.</p>
+          <p class="hero__role" data-en="Machine Learning Engineer">Engenheiro de Machine Learning</p>
+          <p class="hero__lead" data-en="I build forecasting models, local LLM assistants and computer vision systems, from data preparation to deployment. 3+ years applying AI to industry in Manaus, Brazil.">Construo modelos de previsão, assistentes com LLMs locais e visão computacional — do tratamento dos dados ao deploy. 3+ anos aplicando IA à indústria em Manaus, AM.</p>
           <div class="actions">
-            <a class="btn btn--primary" href="#projetos">Ver projetos<svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
-            <a class="btn btn--outline" href="#contato"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Entrar em contato</a>
+            <a class="btn btn--primary" href="#projetos"><span data-en="See projects">Ver projetos</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+            <a class="btn btn--outline" href="#contato"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span data-en="Get in touch">Entrar em contato</span></a>
           </div>
         </div>
         <!-- decorative: same numbers appear in Experiência -->
         <div class="terminal" aria-hidden="true">
           <div class="terminal__dots"><span></span><span></span><span></span></div>
-<pre>$ python forecast.py --horizon 1h
+<pre data-en="$ python forecast.py --horizon 1h
+&gt; model: LSTM · industrial furnace
+&gt; mean error: ~15 °C
+
+$ python solar.py --horizon 3h
+&gt; R² = 0.98
+
+$ onnx convert avatar_eval
+&gt; 6 s → 2.5 s  (2.4× faster)">$ python forecast.py --horizon 1h
 &gt; modelo: LSTM · forno industrial
 &gt; erro médio: ~15 °C
 
@@ -81,27 +95,27 @@ $ onnx convert avatar_eval
       </div>
     </section>
 
-    <section class="areas" id="sobre" aria-label="Áreas de atuação">
+    <section class="areas" id="sobre" aria-label="Áreas de atuação" data-en-aria-label="Focus areas">
       <ul class="container areas__grid">
         <li class="area">
           <span class="area__icon"><svg class="icon" aria-hidden="true"><use href="#i-trending-up"/></svg></span>
-          <h2 class="area__title">Séries temporais</h2>
-          <p>Previsão industrial e de energia com LSTM e Transformers.</p>
+          <h2 class="area__title" data-en="Time series">Séries temporais</h2>
+          <p data-en="Industrial and energy forecasting with LSTMs and Transformers.">Previsão industrial e de energia com LSTM e Transformers.</p>
         </li>
         <li class="area">
           <span class="area__icon"><svg class="icon" aria-hidden="true"><use href="#i-cpu"/></svg></span>
-          <h2 class="area__title">LLMs locais</h2>
-          <p>Assistentes com llama.cpp rodando no servidor do cliente.</p>
+          <h2 class="area__title" data-en="Local LLMs">LLMs locais</h2>
+          <p data-en="Assistants running on llama.cpp on the client's own server.">Assistentes com llama.cpp rodando no servidor do cliente.</p>
         </li>
         <li class="area">
           <span class="area__icon"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></span>
-          <h2 class="area__title">Visão computacional</h2>
-          <p>Detecção, CLIP e YOLO, do treino ao dispositivo.</p>
+          <h2 class="area__title" data-en="Computer vision">Visão computacional</h2>
+          <p data-en="Detection, CLIP and YOLO, from training to the device.">Detecção, CLIP e YOLO, do treino ao dispositivo.</p>
         </li>
         <li class="area">
           <span class="area__icon"><svg class="icon" aria-hidden="true"><use href="#i-server"/></svg></span>
-          <h2 class="area__title">Deploy otimizado</h2>
-          <p>APIs com FastAPI e modelos acelerados com ONNX e TensorRT.</p>
+          <h2 class="area__title" data-en="Optimized deployment">Deploy otimizado</h2>
+          <p data-en="FastAPI services and models accelerated with ONNX and TensorRT.">APIs com FastAPI e modelos acelerados com ONNX e TensorRT.</p>
         </li>
       </ul>
     </section>
@@ -109,21 +123,21 @@ $ onnx convert avatar_eval
     <section class="section section--surface" id="experiencia" aria-labelledby="exp-title">
       <div class="container">
         <header class="section-head">
-          <p class="kicker">// experiência</p>
-          <h2 class="section-title" id="exp-title">Onde apliquei IA</h2>
+          <p class="kicker" data-en="// experience">// experiência</p>
+          <h2 class="section-title" id="exp-title" data-en="Where I've applied AI">Onde apliquei IA</h2>
         </header>
 
         <article class="job">
-          <p class="mono-date job__date">Jun 2025 — Presente</p>
+          <p class="mono-date job__date" data-en="Jun 2025 — Present">Jun 2025 — Presente</p>
           <div class="job__body">
-            <h3 class="job__role">Desenvolvedor de IA (Full Stack Jr.)</h3>
+            <h3 class="job__role" data-en="AI Developer (Jr. Full Stack)">Desenvolvedor de IA (Full Stack Jr.)</h3>
             <p class="job__company">Instituto Conecthus</p>
             <ul class="bullets">
-              <li>Pipeline que coleta e organiza dados de 4 linhas de produção (12 máquinas), reduzindo 3 GB para ~5 MB.</li>
-              <li>Assistente virtual com LLM local (llama.cpp) sobre o sistema de gestão de ativos, rodando no servidor do cliente.</li>
-              <li>Previsão de temperatura de forno industrial 1 h à frente (LSTM, erro médio ~15 °C) e de geração solar 3 h à frente (R² 0,98).</li>
+              <li data-en="Pipeline that collects and organizes data from 4 production lines (12 machines), shrinking 3 GB to ~5 MB.">Pipeline que coleta e organiza dados de 4 linhas de produção (12 máquinas), reduzindo 3 GB para ~5 MB.</li>
+              <li data-en="Virtual assistant powered by a local LLM (llama.cpp) on top of the asset management system, running on the client's server.">Assistente virtual com LLM local (llama.cpp) sobre o sistema de gestão de ativos, rodando no servidor do cliente.</li>
+              <li data-en="Industrial furnace temperature forecasting 1 h ahead (LSTM, mean error ~15 °C) and solar generation forecasting 3 h ahead (R² 0.98).">Previsão de temperatura de forno industrial 1 h à frente (LSTM, erro médio ~15 °C) e de geração solar 3 h à frente (R² 0,98).</li>
             </ul>
-            <ul class="chips" aria-label="Tecnologias">
+            <ul class="chips" aria-label="Tecnologias" data-en-aria-label="Technologies">
               <li>LSTM</li><li>Transformer</li><li>llama.cpp</li><li>FastAPI</li><li>MLflow</li>
             </ul>
           </div>
@@ -132,28 +146,28 @@ $ onnx convert avatar_eval
         <article class="job">
           <p class="mono-date job__date">Nov 2024 — Jul 2025</p>
           <div class="job__body">
-            <h3 class="job__role">Estagiário em Machine Learning</h3>
-            <p class="job__company">Sidia Instituto de Ciência e Tecnologia</p>
+            <h3 class="job__role" data-en="Machine Learning Intern">Estagiário em Machine Learning</h3>
+            <p class="job__company" data-en="Sidia Institute of Science and Technology">Sidia Instituto de Ciência e Tecnologia</p>
             <ul class="bullets">
-              <li>Avaliação automática de fidelidade de avatares gerados por IA, nota de 0 a 1 (CLIP).</li>
-              <li>Inferência 2,4× mais rápida (6 s → 2,5 s) com conversão para ONNX; comparação FLUX × Stable Diffusion.</li>
+              <li data-en="Automatic fidelity scoring of AI-generated avatars, from 0 to 1 (CLIP).">Avaliação automática de fidelidade de avatares gerados por IA, nota de 0 a 1 (CLIP).</li>
+              <li data-en="2.4× faster inference (6 s → 2.5 s) by converting to ONNX; FLUX vs. Stable Diffusion comparison.">Inferência 2,4× mais rápida (6 s → 2,5 s) com conversão para ONNX; comparação FLUX × Stable Diffusion.</li>
             </ul>
-            <ul class="chips" aria-label="Tecnologias">
+            <ul class="chips" aria-label="Tecnologias" data-en-aria-label="Technologies">
               <li>CLIP</li><li>ONNX</li><li>FLUX</li><li>Stable Diffusion</li>
             </ul>
           </div>
         </article>
 
         <article class="job">
-          <p class="mono-date job__date">Mar 2023 — Abr 2024</p>
+          <p class="mono-date job__date" data-en="Mar 2023 — Apr 2024">Mar 2023 — Abr 2024</p>
           <div class="job__body">
-            <h3 class="job__role">Desenvolvedor de IA (Full Stack Jr.)</h3>
+            <h3 class="job__role" data-en="AI Developer (Jr. Full Stack)">Desenvolvedor de IA (Full Stack Jr.)</h3>
             <p class="job__company">Instituto Itriad</p>
             <ul class="bullets">
-              <li>Estimativa de direção da cabeça para detectar pessoas se olhando em babá eletrônica (cliente de Taiwan).</li>
-              <li>Detector de sorriso de bebê embarcado no dispositivo (YOLOv5 + ONNX + TensorRT).</li>
+              <li data-en="Head pose estimation to detect people looking at each other in a baby monitor (client in Taiwan).">Estimativa de direção da cabeça para detectar pessoas se olhando em babá eletrônica (cliente de Taiwan).</li>
+              <li data-en="On-device baby smile detector (YOLOv5 + ONNX + TensorRT).">Detector de sorriso de bebê embarcado no dispositivo (YOLOv5 + ONNX + TensorRT).</li>
             </ul>
-            <ul class="chips" aria-label="Tecnologias">
+            <ul class="chips" aria-label="Tecnologias" data-en-aria-label="Technologies">
               <li>YOLOv5</li><li>TensorRT</li><li>Edge AI</li>
             </ul>
           </div>
@@ -161,15 +175,136 @@ $ onnx convert avatar_eval
       </div>
     </section>
 
-    <section class="section section--projects" id="projetos" aria-labelledby="proj-title">
+    <section class="section" id="estudos" aria-labelledby="cases-title">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker" data-en="// case studies">// estudos de caso</p>
+          <h2 class="section-title" id="cases-title" data-en="Inside the projects">Por dentro dos projetos</h2>
+          <p class="section-lead" data-en="The problem, how it was built and the results, with numbers taken from the repositories themselves.">O problema, como foi feito e os resultados, com os números tirados dos próprios repositórios.</p>
+        </header>
+
+        <div class="cases">
+          <article class="case">
+            <div class="case__content">
+              <div class="case__intro">
+                <p class="case__meta" data-en="01 · computer vision · python">01 · visão computacional · python</p>
+                <h3 class="case__title" data-en="Automatic answer sheet grading">Correção automática de gabaritos</h3>
+                <p class="case__problem" data-en="Detect which option was marked for each question on scanned or photographed answer sheets, to automate grading of multiple-choice exams.">Detectar, em folhas de resposta escaneadas ou fotografadas, qual alternativa foi marcada em cada questão, para automatizar a correção de provas de múltipla escolha.</p>
+              </div>
+              <div class="case__how">
+                <h4 class="case__label" data-en="How it was built">Como foi feito</h4>
+                <ol class="steps">
+                  <li data-en="Public answer sheet datasets converted to YOLO format, with one class per option (A–D).">Conversão de datasets públicos de gabaritos para o formato YOLO, com uma classe por alternativa (A–D).</li>
+                  <li data-en="A YOLO detector trained on an 80/20 train/validation split, without data augmentation.">Treino de um detector YOLO com divisão 80/20 entre treino e validação, sem data augmentation.</li>
+                  <li data-en="At inference, each filled option comes out with its class and confidence, ready to compute the score.">Na inferência, cada alternativa preenchida sai com classe e confiança, pronta para gerar a nota.</li>
+                </ol>
+              </div>
+              <dl class="stats">
+                <div class="stat"><dt>mAP50</dt><dd data-en="0.970">0,970</dd></div>
+                <div class="stat"><dt data-en="precision">precisão</dt><dd data-en="0.966">0,966</dd></div>
+                <div class="stat"><dt>recall</dt><dd data-en="0.965">0,965</dd></div>
+              </dl>
+              <div class="case__foot">
+                <p data-en="Validation: 219 images, 19,710 marks.">Validação: 219 imagens, 19.710 marcações.</p>
+                <a class="link-more" href="https://github.com/Migliorin/Multiple-Choise-Recognition" target="_blank" rel="noopener"><span data-en="View repository">Ver repositório</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+            <figure class="case__visual">
+              <img class="case__img" src="assets/case-gabaritos.jpg" width="685" height="900" loading="lazy" decoding="async"
+                   alt="Quatro folhas de resposta com as alternativas marcadas destacadas pelo detector, cada uma com a letra e a confiança"
+                   data-en-alt="Four answer sheets with the marked options highlighted by the detector, each with its letter and confidence">
+              <figcaption data-en="Validation predictions: class (A–D) and confidence.">Predições na validação: classe (A–D) e confiança.</figcaption>
+            </figure>
+          </article>
+
+          <article class="case">
+            <div class="case__content">
+              <div class="case__intro">
+                <p class="case__meta" data-en="02 · fundamentals · c">02 · fundamentos · c</p>
+                <h3 class="case__title" data-en="A neural network in C, from scratch">Rede neural em C, do zero</h3>
+                <p class="case__problem" data-en="Understanding backpropagation from the inside: a multilayer perceptron in plain C, with no ML libraries and every gradient derived by hand.">Entender backpropagation por dentro: um perceptron multicamadas em C puro, sem bibliotecas de ML, com cada gradiente derivado à mão.</p>
+              </div>
+              <div class="case__how">
+                <h4 class="case__label" data-en="How it was built">Como foi feito</h4>
+                <ol class="steps">
+                  <li data-en="Matrix operations implemented from scratch: multiplication, transpose and scalar multiplication.">Operações de matriz implementadas do zero: multiplicação, transposta e multiplicação por escalar.</li>
+                  <li data-en="Linear, ReLU and softmax layers with cross-entropy. Each layer receives ∂L/∂Y and returns the input gradient, without building the Jacobian.">Camadas linear, ReLU e softmax com cross-entropy. Cada camada recebe ∂L/∂Y e devolve o gradiente da entrada, sem montar o Jacobiano.</li>
+                  <li data-en="Trained with SGD and He initialization on the Wine dataset (UCI): 178 samples, 13 features, 3 classes, stratified 70/15/15 split.">Treino com SGD e inicialização He no dataset Wine (UCI): 178 amostras, 13 features, 3 classes, divisão estratificada 70/15/15.</li>
+                </ol>
+              </div>
+              <dl class="stats">
+                <div class="stat"><dt data-en="test accuracy">acurácia no teste</dt><dd data-en="0.963">0,963</dd></div>
+                <div class="stat"><dt data-en="layers × neurons">camadas × neurônios</dt><dd>8 × 32</dd></div>
+                <div class="stat"><dt data-en="per epoch">por época</dt><dd>~5 ms</dd></div>
+              </dl>
+              <div class="case__foot">
+                <p data-en="30,000 epochs, learning rate 0.001.">30.000 épocas, taxa de aprendizado 0,001.</p>
+                <a class="link-more" href="https://github.com/Migliorin/Neural-Network-Scratch" target="_blank" rel="noopener"><span data-en="View repository">Ver repositório</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+            <figure class="case__visual">
+              <div class="matrix">
+                <p class="matrix__title" data-en="confusion matrix · test">matriz de confusão · teste</p>
+                <p class="matrix__axes" data-en="rows: actual · columns: predicted">linhas: real · colunas: previsto</p>
+                <table>
+                  <thead><tr><td></td><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">1</th><td class="is-hit">9</td><td>0</td><td>0</td></tr>
+                    <tr><th scope="row">2</th><td class="is-miss">1</td><td class="is-hit">10</td><td>0</td></tr>
+                    <tr><th scope="row">3</th><td>0</td><td>0</td><td class="is-hit">7</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <figcaption data-en="Wine dataset (UCI): 26 of 27 test samples correct.">Dataset Wine (UCI): 26 de 27 amostras de teste corretas.</figcaption>
+            </figure>
+          </article>
+
+          <article class="case">
+            <div class="case__content">
+              <div class="case__intro">
+                <p class="case__meta" data-en="03 · llms and rag · python">03 · llms e rag · python</p>
+                <h3 class="case__title" data-en="RAG with layout-guided OCR extraction">RAG com extração de OCR guiada por layout</h3>
+                <p class="case__problem" data-en="Turn PDFs into structured Markdown before indexing: instead of running OCR on the whole page, the layout is detected first and each region is read separately, so the RAG gets chunks organized by section.">Transformar PDFs em Markdown estruturado antes de indexar: em vez de passar o OCR na página inteira, o layout é detectado primeiro e cada região é lida separadamente, para o RAG receber chunks organizados por seção.</p>
+              </div>
+              <div class="case__how">
+                <h4 class="case__label" data-en="How it was built">Como foi feito</h4>
+                <ol class="steps">
+                  <li data-en="Each page becomes an image, and a YOLO12n detector trained for layout splits it into 8 region types (sections, paragraphs, tables, figures and captions) in reading order.">Cada página vira imagem e um detector YOLO12n treinado para layout separa 8 tipos de região (seções, parágrafos, tabelas, figuras e legendas) em ordem de leitura.</li>
+                  <li data-en="Each crop goes through GLM-OCR on its own, with retries and exponential backoff.">Cada recorte passa pelo GLM-OCR isoladamente, com retry e backoff exponencial.</li>
+                  <li data-en="The region class becomes structure: headings turn into #, ## and ###, HTML tables into Markdown tables, and captions are marked.">A classe da região vira estrutura: títulos viram #, ## e ###, tabelas HTML viram tabelas Markdown e legendas ficam marcadas.</li>
+                  <li data-en="The Markdown is split by Docling's HybridChunker following its structure, embedded with Qwen3 Embedding 0.6B and indexed in Qdrant.">O Markdown é dividido pelo HybridChunker do Docling respeitando a estrutura, vetorizado com Qwen3 Embedding 0.6B e indexado no Qdrant.</li>
+                </ol>
+              </div>
+              <dl class="stats">
+                <div class="stat"><dt data-en="layout mAP50">mAP50 do layout</dt><dd data-en="0.922">0,922</dd></div>
+                <div class="stat"><dt data-en="precision">precisão</dt><dd data-en="0.884">0,884</dd></div>
+                <div class="stat"><dt>recall</dt><dd data-en="0.899">0,899</dd></div>
+              </dl>
+              <div class="case__foot">
+                <p data-en="Detector: YOLO12n, 64 epochs, 1120 px images.">Detector: YOLO12n, 64 épocas, imagens de 1120 px.</p>
+                <a class="link-more" href="https://github.com/Migliorin/Effective-RAG" target="_blank" rel="noopener"><span data-en="View repository">Ver repositório</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a>
+              </div>
+            </div>
+            <figure class="case__visual">
+              <img class="case__img" src="assets/case-effective-rag.jpg" width="760" height="760" loading="lazy" decoding="async"
+                   alt="Quatro páginas de artigos com regiões detectadas: figura, tabela, legendas, parágrafos e subseção"
+                   data-en-alt="Four paper pages with detected regions: figure, table, captions, paragraphs and subsection">
+              <figcaption data-en="Detector predictions on validation: each region with its class and confidence.">Predições do detector na validação: cada região com classe e confiança.</figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--surface section--projects" id="projetos" aria-labelledby="proj-title">
       <div class="container">
         <div class="projects-head">
           <header class="section-head">
-            <p class="kicker">// projetos</p>
-            <h2 class="section-title" id="proj-title">Projetos em destaque</h2>
+            <p class="kicker" data-en="// projects">// projetos</p>
+            <h2 class="section-title" id="proj-title" data-en="Featured projects">Projetos em destaque</h2>
           </header>
           <a class="link-more" href="https://github.com/Migliorin?tab=repositories" target="_blank" rel="noopener">
-            Ver todos no GitHub<svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+            <span data-en="See all on GitHub">Ver todos no GitHub</span><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
           </a>
         </div>
 
@@ -180,8 +315,8 @@ $ onnx convert avatar_eval
               <svg class="icon project__link" aria-hidden="true"><use href="#i-github"/></svg>
             </div>
             <h3 class="project__title"><a href="https://github.com/Migliorin/Effective-RAG" target="_blank" rel="noopener">Effective RAG</a></h3>
-            <p>Sistema RAG experimental focado em busca semântica, com backend e chatbot no NextLevel-Knowledge.</p>
-            <ul class="chips" aria-label="Tópicos"><li>RAG</li><li>Embeddings</li><li>LLM</li></ul>
+            <p data-en="PDFs become structured Markdown through layout detection (YOLO) and per-region OCR, then chunks indexed in Qdrant.">PDFs viram Markdown estruturado com detecção de layout (YOLO) e OCR por região, depois chunks indexados no Qdrant.</p>
+            <ul class="chips" aria-label="Tópicos" data-en-aria-label="Topics"><li>RAG</li><li>OCR</li><li>Qdrant</li></ul>
           </li>
           <li class="project">
             <div class="project__top">
@@ -189,8 +324,8 @@ $ onnx convert avatar_eval
               <svg class="icon project__link" aria-hidden="true"><use href="#i-github"/></svg>
             </div>
             <h3 class="project__title"><a href="https://github.com/Migliorin/Agent-Local" target="_blank" rel="noopener">Agent Local</a></h3>
-            <p>Agente de IA executado localmente, sem depender de APIs externas.</p>
-            <ul class="chips" aria-label="Tópicos"><li>Agents</li><li>LLM local</li></ul>
+            <p data-en="AI agent that runs locally, with no dependence on external APIs.">Agente de IA executado localmente, sem depender de APIs externas.</p>
+            <ul class="chips" aria-label="Tópicos" data-en-aria-label="Topics"><li>Agents</li><li data-en="Local LLM">LLM local</li></ul>
           </li>
           <li class="project">
             <div class="project__top">
@@ -198,58 +333,76 @@ $ onnx convert avatar_eval
               <svg class="icon project__link" aria-hidden="true"><use href="#i-github"/></svg>
             </div>
             <h3 class="project__title"><a href="https://github.com/Migliorin/Workshop-ML-LLM" target="_blank" rel="noopener">Workshop ML &amp; LLM</a></h3>
-            <p>Notebooks, slides e um servidor MCP com banco de dados usados em workshop de dados e ML.</p>
-            <ul class="chips" aria-label="Tópicos"><li>MCP</li><li>Workshop</li><li>Ensino</li></ul>
+            <p data-en="Notebooks, slides and an MCP server with a database, used in a data and ML workshop.">Notebooks, slides e um servidor MCP com banco de dados usados em workshop de dados e ML.</p>
+            <ul class="chips" aria-label="Tópicos" data-en-aria-label="Topics"><li>MCP</li><li>Workshop</li><li data-en="Teaching">Ensino</li></ul>
           </li>
           <li class="project">
             <div class="project__top">
               <span class="lang lang--jupyter">Jupyter</span>
               <svg class="icon project__link" aria-hidden="true"><use href="#i-github"/></svg>
             </div>
-            <h3 class="project__title"><a href="https://github.com/Migliorin/Attention-Is-All-You-Need-From-Scratch" target="_blank" rel="noopener">Transformer do zero</a></h3>
-            <p>Implementação do paper "Attention Is All You Need" do zero, peça por peça.</p>
-            <ul class="chips" aria-label="Tópicos"><li>Transformers</li><li>PyTorch</li></ul>
+            <h3 class="project__title"><a href="https://github.com/Migliorin/Attention-Is-All-You-Need-From-Scratch" target="_blank" rel="noopener" data-en="Transformer from scratch">Transformer do zero</a></h3>
+            <p data-en="The &quot;Attention Is All You Need&quot; paper implemented from scratch, piece by piece.">Implementação do paper "Attention Is All You Need" do zero, peça por peça.</p>
+            <ul class="chips" aria-label="Tópicos" data-en-aria-label="Topics"><li>Transformers</li><li>PyTorch</li></ul>
           </li>
           <li class="project">
             <div class="project__top">
               <span class="lang lang--c">C</span>
               <svg class="icon project__link" aria-hidden="true"><use href="#i-github"/></svg>
             </div>
-            <h3 class="project__title"><a href="https://github.com/Migliorin/Neural-Network-Scratch" target="_blank" rel="noopener">Rede neural em C</a></h3>
-            <p>MLP em C puro treinado com backpropagation baseado em diferenciação automática.</p>
-            <ul class="chips" aria-label="Tópicos"><li>C</li><li>Autodiff</li></ul>
+            <h3 class="project__title"><a href="https://github.com/Migliorin/Neural-Network-Scratch" target="_blank" rel="noopener" data-en="Neural network in C">Rede neural em C</a></h3>
+            <p data-en="MLP in plain C trained with backpropagation, with gradients derived by hand.">MLP em C puro treinado com backpropagation, com os gradientes derivados à mão.</p>
+            <ul class="chips" aria-label="Tópicos" data-en-aria-label="Topics"><li>C</li><li>Backprop</li></ul>
           </li>
           <li class="project">
             <div class="project__top">
               <span class="lang lang--python">Python</span>
               <svg class="icon project__link" aria-hidden="true"><use href="#i-github"/></svg>
             </div>
-            <h3 class="project__title"><a href="https://github.com/Migliorin/deepfake-detection" target="_blank" rel="noopener">Detecção de Deepfake</a></h3>
-            <p>Código do artigo publicado no ENIAC/BRACIS 2023: processamento de imagens aplicado a uma rede de detecção.</p>
-            <ul class="chips" aria-label="Tópicos"><li>Visão</li><li>Pesquisa</li></ul>
+            <h3 class="project__title"><a href="https://github.com/Migliorin/deepfake-detection" target="_blank" rel="noopener" data-en="Deepfake detection">Detecção de Deepfake</a></h3>
+            <p data-en="Code for the paper published at ENIAC/BRACIS 2023: image processing applied to a detection network.">Código do artigo publicado no ENIAC/BRACIS 2023: processamento de imagens aplicado a uma rede de detecção.</p>
+            <ul class="chips" aria-label="Tópicos" data-en-aria-label="Topics"><li data-en="Vision">Visão</li><li data-en="Research">Pesquisa</li></ul>
+          </li>
+          <li class="project">
+            <div class="project__top">
+              <span class="lang lang--python">Python</span>
+              <svg class="icon project__link" aria-hidden="true"><use href="#i-github"/></svg>
+            </div>
+            <h3 class="project__title"><a href="https://github.com/Migliorin/Multiple-Choise-Recognition" target="_blank" rel="noopener" data-en="Automatic answer sheet grading">Correção automática de gabaritos</a></h3>
+            <p data-en="Detection network that identifies the marked options on answer sheets. 0.97 mAP50 on validation.">Rede de detecção que identifica as alternativas marcadas em folhas de resposta. mAP50 de 0,97 na validação.</p>
+            <ul class="chips" aria-label="Tópicos" data-en-aria-label="Topics"><li data-en="Vision">Visão</li><li data-en="Detection">Detecção</li></ul>
+          </li>
+          <li class="project">
+            <div class="project__top">
+              <span class="lang lang--python">Python</span>
+              <svg class="icon project__link" aria-hidden="true"><use href="#i-github"/></svg>
+            </div>
+            <h3 class="project__title"><a href="https://github.com/Migliorin/Face-Similarity" target="_blank" rel="noopener" data-en="Face similarity">Similaridade facial</a></h3>
+            <p data-en="Case study with triplet loss: a MobileNetV2 backbone that learns embeddings where faces of the same person end up close together.">Estudo de caso com triplet loss: backbone MobileNetV2 que aprende embeddings em que rostos da mesma pessoa ficam próximos.</p>
+            <ul class="chips" aria-label="Tópicos" data-en-aria-label="Topics"><li>Triplet loss</li><li>PyTorch</li></ul>
           </li>
         </ul>
       </div>
     </section>
 
-    <section class="section section--surface section--pubs" id="publicacoes" aria-labelledby="pub-title">
+    <section class="section section--pubs" id="publicacoes" aria-labelledby="pub-title">
       <div class="container">
         <header class="section-head">
-          <p class="kicker">// pesquisa</p>
-          <h2 class="section-title" id="pub-title">Publicações</h2>
+          <p class="kicker" data-en="// research">// pesquisa</p>
+          <h2 class="section-title" id="pub-title" data-en="Publications">Publicações</h2>
         </header>
         <ul class="pubs">
           <li class="pub">
             <div>
-              <h3 class="pub__title"><a href="https://doi.org/10.5753/eniac.2023.234266" target="_blank" rel="noopener">Aplicação de Processamento Digital de Imagens em uma rede de detecção de Deepfake</a></h3>
+              <h3 class="pub__title" lang="pt-BR"><a href="https://doi.org/10.5753/eniac.2023.234266" target="_blank" rel="noopener">Aplicação de Processamento Digital de Imagens em uma rede de detecção de Deepfake</a></h3>
               <p class="pub__venue">ENIAC/BRACIS 2023 (SBC) · DOI 10.5753/eniac.2023.234266</p>
             </div>
             <p class="mono-date">2023</p>
           </li>
           <li class="pub">
             <div>
-              <h3 class="pub__title">Modelo para Análise Automática de Perguntas e Respostas sobre a COVID-19</h3>
-              <p class="pub__venue">Projeto de pesquisa FAPEAM · graduação</p>
+              <h3 class="pub__title" lang="pt-BR">Modelo para Análise Automática de Perguntas e Respostas sobre a COVID-19</h3>
+              <p class="pub__venue" data-en="FAPEAM research project · undergraduate">Projeto de pesquisa FAPEAM · graduação</p>
             </div>
             <p class="mono-date">2020–21</p>
           </li>
@@ -257,28 +410,28 @@ $ onnx convert avatar_eval
       </div>
     </section>
 
-    <section class="section section--skills" aria-labelledby="skills-title">
+    <section class="section section--surface section--skills" aria-labelledby="skills-title">
       <div class="container">
         <header class="section-head">
           <p class="kicker">// stack</p>
-          <h2 class="section-title" id="skills-title">Habilidades</h2>
+          <h2 class="section-title" id="skills-title" data-en="Skills">Habilidades</h2>
         </header>
         <dl class="skills">
-          <div class="skill"><dt>Linguagens</dt><dd>Python, C++, SQL</dd></div>
-          <div class="skill"><dt>Modelagem</dt><dd>Deep Learning (CNNs, LSTMs, Transformers), LLMs, VLMs, CLIP, YOLO, difusão (FLUX / Stable Diffusion), tool calling</dd></div>
+          <div class="skill"><dt data-en="Languages">Linguagens</dt><dd>Python, C++, SQL</dd></div>
+          <div class="skill"><dt data-en="Modeling">Modelagem</dt><dd data-en="Deep Learning (CNNs, LSTMs, Transformers), LLMs, VLMs, CLIP, YOLO, diffusion (FLUX / Stable Diffusion), tool calling">Deep Learning (CNNs, LSTMs, Transformers), LLMs, VLMs, CLIP, YOLO, difusão (FLUX / Stable Diffusion), tool calling</dd></div>
           <div class="skill"><dt>Frameworks</dt><dd>PyTorch, PyTorch Lightning, TensorFlow, Keras, Scikit-learn, Hugging Face (Transformers, Datasets, PEFT/LoRA)</dd></div>
-          <div class="skill"><dt>MLOps &amp; Deploy</dt><dd>FastAPI, Docker, ONNX, TensorRT, llama.cpp, MLflow, TensorBoard, servidores com GPU, Git, Linux</dd></div>
-          <div class="skill"><dt>Formação</dt><dd>Bacharelado em Engenharia de Computação — Universidade do Estado do Amazonas (2019–2026)</dd></div>
+          <div class="skill"><dt>MLOps &amp; Deploy</dt><dd data-en="FastAPI, Docker, ONNX, TensorRT, llama.cpp, MLflow, TensorBoard, GPU servers, Git, Linux">FastAPI, Docker, ONNX, TensorRT, llama.cpp, MLflow, TensorBoard, servidores com GPU, Git, Linux</dd></div>
+          <div class="skill"><dt data-en="Education">Formação</dt><dd data-en="B.Sc. in Computer Engineering — Amazonas State University (2019–2026)">Bacharelado em Engenharia de Computação — Universidade do Estado do Amazonas (2019–2026)</dd></div>
         </dl>
       </div>
     </section>
 
-    <section class="section section--surface section--contact" id="contato" aria-labelledby="contact-title">
+    <section class="section section--contact" id="contato" aria-labelledby="contact-title">
       <div class="container">
         <div class="contact">
-          <p class="kicker">// contato</p>
-          <h2 class="contact__title" id="contact-title">Quer conversar sobre ML, LLMs ou visão computacional?</h2>
-          <p class="contact__lead">Me encontre por aqui.</p>
+          <p class="kicker" data-en="// contact">// contato</p>
+          <h2 class="contact__title" id="contact-title" data-en="Want to talk about ML, LLMs or computer vision?">Quer conversar sobre ML, LLMs ou visão computacional?</h2>
+          <p class="contact__lead" data-en="Find me here.">Me encontre por aqui.</p>
           <div class="actions actions--contact">
             <a class="btn btn--primary" href="mailto:lucasmigliorin@hotmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>lucasmigliorin@hotmail.com</a>
             <a class="btn btn--outline" href="https://www.linkedin.com/in/lucas-migliorin" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
@@ -292,7 +445,7 @@ $ onnx convert avatar_eval
   <footer class="footer">
     <div class="container footer__inner">
       <p>© 2026 Lucas Migliorin da Rosa</p>
-      <p class="footer__place">Manaus, AM · Brasil</p>
+      <p class="footer__place" data-en="Manaus, AM · Brazil">Manaus, AM · Brasil</p>
     </div>
   </footer>
 </body>
